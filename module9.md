@@ -12,32 +12,24 @@ Algorithm:
 7.	Use the display function to visualize the stack's contents
  
 Program:
-
-~~~
-#include <stdio.h>
-void square();
-int main(){
-    square();
-    return 0;
+```
+int stack[100],top,i;
+void display()
+{
+    for(i=top;i>=0;i--)
+    {
+        printf("%d\n",stack[i]);
+    }
 }
-void square(){
-    int a;
-    scanf("%d",&a);
-    float ans = a*a;
-    printf("The square of %d is : %.2f",a,ans);
-}
-~~~
-
+```
 Output:
 
-<img width="302" height="419" alt="725376874-6d6235b5-ad0f-4821-bc9b-a468064d35d4" src="https://github.com/user-attachments/assets/86e9c21b-7289-4a24-8fdb-5204968db421" />
-
-
-
+<img width="302" height="419" alt="image" src="https://github.com/user-attachments/assets/8954e57d-9340-457c-8232-5bfb3126052b" />
 
 Result:
-Thus, the program to display stack elements using an array is verified successfully.
- 
+
+Thus, the program has been verified successfully.
+All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
 
 EXP NO:12  PROGRAM TO PUSH THE GIVEN ELEMENT IN TO A STACK USING ARRAY.
 Aim:
@@ -49,8 +41,7 @@ Algorithm:
 4.	Call the push function as needed.
  
 Program:
-
-~~~
+```
 char stack[100];
 int size=3,top=-1;
 void push (char data)
@@ -62,3 +53,139 @@ void push (char data)
     else
     {
         top++;
+        stack[top]=data;
+    }
+}
+```
+Output:
+
+<img width="410" height="442" alt="image" src="https://github.com/user-attachments/assets/f6e32b5b-9fb3-4355-84cf-d73d9b785813" />
+
+Result:
+
+Thus, the program has been verified successfully.
+All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+
+ 
+EXP NO:13 C PROGRAM TO DISPLAY QUEUE ELEMENTS USING ARRAY.
+Aim:
+To write a C program to display queue elements using array
+
+Algorithm:
+1.	Declare global variables for the queue, rear, front, and iteration.
+2.	Define the display function to print the elements of the queue.
+3.	Initialize the queue, rear, and front as needed.
+4.	Call the display function and perform other queue operations as needed.
+ 
+Program:
+```
+float queue[100];
+int front,rear,i;
+void display()
+{
+    if(front==-1)
+    {
+        printf("No elements to display");
+    }
+    else
+    {
+        for(i=front;i<=rear;i++)
+        {
+            printf("%.1f ",queue[i]);
+        }
+    }
+}
+```
+Output:
+
+<img width="576" height="425" alt="image" src="https://github.com/user-attachments/assets/1d8a244b-563a-4907-932b-aad66d526847" />
+
+Result:
+
+Thus, the program has been verified successfully.
+All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+
+ 
+EXP NO:14 C PROGRAM TO INSERT ELEMENTS IN QUEUE USING ARRAY.
+Aim:
+To write a C program to insert elements in queue using array.
+
+Algorithm:
+1.	Declare global variables for the size, rear, front, and the queue itself.
+2.	Define the enqueue function to add a float to the queue.
+3.	Initialize the rear, front, and size of the queue as needed.
+4.	Call the enqueue function as needed.
+
+Program:
+```
+float queue[50];
+int front,rear,size=5;
+void enqueue(float data)
+{
+    if(front==-1||front<size)
+    {
+        front=0;
+        rear++;
+        queue[rear]=data;
+    }
+}
+```
+Output:
+
+<img width="651" height="361" alt="image" src="https://github.com/user-attachments/assets/396fe86a-2dff-4fdc-aab4-fc609dd7ce16" />
+
+
+Result:
+
+Thus, the program has been verified successfully.
+All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+
+
+ 
+EXP NO:15 C FUNCTION TO DELETE ELEMENTS IN QUEUE USING ARRAY
+
+
+
+Aim:
+
+To create a function in C that deletes an element from a queue implemented using an array.
+
+Algorithm:
+
+1.	Check if the Queue is Empty
+o	If the front pointer is -1, it means the queue is empty, and there are no elements to delete. Print a message indicating that the queue is empty.
+2.	Delete the Front Element
+o	If the queue is not empty, the element at the front index is deleted.
+o	Increment the front pointer by 1 to remove the element and point to the next element in the queue.
+3.	Check if the Queue Becomes Empty After Deletion:
+o	After deletion, check if the front pointer has passed the rear pointer (front > rear). If this is true, reset both front and rear to -1, indicating that the queue is now empty.
+4.	End the Function.
+
+
+
+Program:
+```
+int queue[50];
+int front, rear,i;
+void dequeue()
+{
+    if(front==-1||front>rear)
+    {
+        printf("Queue");
+    }
+    else
+    {
+        front++;
+    }
+}
+```
+Output:
+
+<img width="654" height="524" alt="image" src="https://github.com/user-attachments/assets/8f9ee966-6fdd-4b0b-9047-27ad44abefa5" />
+
+
+Result:
+
+Thus, the program has been verified successfully.
+All outputs were obtained as expected, the logic was validated, and the execution was completed without any errors or issues.
+
