@@ -1,4 +1,161 @@
-EXP NO:1 C PROGRAM FOR ARRAY OF STRUCTURE TO CHECK ELIGIBILITY FOR THE VACCINE.
+## EXP NO:1 C PROGRAM FOR ARRAY OF STRUCTURE TO CHECK ELIGIBILITY FOR THE VACCINE.
+
+### Aim:
+To write a C program for array of structure to check eligibility for the vaccine person age above 6 years of age.
+
+### Algorithm:
+1.	Declare structure eligible with age (integer) and n (character array)
+2.	Declare variable e of type eligible
+3.	Input age and name using scanf, store in e
+4.	If e.age <= 6
+-	Print "Vaccine Eligibility: No"
+Else
+-	Print "Vaccine Eligibility: Yes"
+5.	Print details (e.age, e.n)
+6.	Return 0
+ 
+### Program:
+
+```c
+#include <stdio.h>
+
+struct eligible {
+    int age;
+    char n[50];
+};
+
+int main() {
+    struct eligible e;
+
+    scanf("%d", &e.age);
+    scanf("%s", e.n);
+    printf("Age:%d\n", e.age);
+    printf("Name:%s", e.n);
+    printf("vaccine:%d\n", e.age);
+    if (e.age <= 6) {
+        printf("eligibility:no\n");
+    } else {
+        printf("eligibility:yes\n");
+    }
+    return 0;
+}
+```
+
+
+### Output:
+
+<img width="568" height="134" alt="image" src="https://github.com/user-attachments/assets/ee5bb1f8-2ef9-4a69-bd1d-8ff37e1406f7" />
+
+
+
+int add(struct numbers n){
+    return n.a+n.b;
+}
+```
+
+
+
+
+### Output:
+
+<img width="259" height="298" alt="image" src="https://github.com/user-attachments/assets/4272eafa-89bb-4429-bcb7-e5bbc37f25ed" />
+
+
+
+
+### Result:
+Thus, the program is verified successfully
+
+---
+ 
+## EXP.NO:3 C PROGRAM TO READ A FILE NAME FROM USER AND WRITE THAT FILE USING FOPEN()
+
+### Aim:
+To write a C program to read a file name from user
+
+### Algorithm:
+1.	Include the necessary header file stdio.h.
+2.	Begin the main function.
+3.	Declare a file pointer p.
+Declare a character array name to store the file name.
+4.	Prompt the user to enter a file name.
+Use scanf to input the file name into the name array.
+5.	Print a message indicating that the file with the specified name has been created successfully.
+6.	Use fopen to open a file with the name provided by the user in write mode ("w").
+-	If successful, continue to the next step.
+-	If unsuccessful, print an error message and exit the program with a non-zero status.
+7.	Print a message indicating that the file has been opened successfully.
+8.	Use fclose to close the file.
+9.	Print a message indicating that the file has been closed.
+10.	End the main function.
+11.	Return 0 to indicate successful program execution.
+ 
+### Program:
+```c
+#include <stdio.h>
+int main(){
+    FILE *file;
+    char a[100];
+    scanf("%s", a);
+    file = fopen(a, "w");
+    printf("%s File Created Successfully\n", a);
+    printf("%s File Opened\n" ,a); 
+    fclose(file);
+    printf("%s File Closed" ,a); 
+}
+```
+
+Declare character arrays name and text. Declare an integer variable num.
+4.	Prompt the user to enter a file name and the number of strings.
+Use scanf to input the file name into the name array and the number of strings into the num variable.
+5.	Use fopen to open a file with the name provided by the user in write mode ("w").
+-	If successful, continue to the next step.
+-	If unsuccessful, print an error message and exit the program with a non-zero status.
+6.	Print a message indicating that the file has been opened successfully.
+7.	Use a loop to input strings from the user and write them to the file using fputs.
+8.	Use fclose to close the file.
+9.	Print a message indicating that data has been added successfully.
+10.	End the main function.
+11.	Return 0 to indicate successful program execution.
+ 
+### Program:
+```c
+#include <stdio.h> 
+
+int main(){
+    FILE *p;
+    char name[20]; 
+    int num;
+    char text[50]; 
+    scanf("%s%d",name,&num); 
+    p=fopen("name","w"); 
+    printf("%s Opened",name); 
+    for(int i=0;i<num;i++){
+        scanf("%s",text); fputs(text,p);
+    }
+    printf("\nData added Successfully");
+}
+```
+
+
+### Output:
+
+<img width="640" height="296" alt="image" src="https://github.com/user-attachments/assets/cabd2553-af72-4f09-a981-cecda5d75e83" />
+
+
+### Result:
+Thus, the program is verified successfully
+
+---
+## Ex No 5 : C PROGRAM TO DISPLAY STUDENT DETAILS USING STRUCTURE
+
+### Algorithm:
+1.Input the number of subjects.
+
+2.Read the integer value n from the user, which represents the number of subjects.
+
+3.Dynamically allocate memory:
+
 4.Use malloc to allocate memory for n subjects. Each subject has a name (array of characters) and marks (integer).
 
 5.If memory allocation fails (i.e., the pointer s is NULL), display an error message and exit the program.
@@ -19,8 +176,9 @@ EXP NO:1 C PROGRAM FOR ARRAY OF STRUCTURE TO CHECK ELIGIBILITY FOR THE VACCINE.
 
 13.End the program by returning 0.
 
-Program:
-~~~
+### Program:
+
+```c
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -49,20 +207,22 @@ int main() {
 
     return 0;
 }
-~~~
+
+```
 
 
 
 
-Output:
+### Output:
 
-<img width="394" height="266" alt="725357634-1ef6f0ac-2c96-4203-925e-1aba3c054ef6" src="https://github.com/user-attachments/assets/96b9e646-2beb-4624-8a9e-2ab23594c8c2" />
-
-
+<img width="394" height="266" alt="image" src="https://github.com/user-attachments/assets/59711b69-6a11-438a-bd1e-881fa34f1464" />
 
 
 
 
 
-Result:
+### Result:
 Thus, the program is verified successfully
+
+
+
